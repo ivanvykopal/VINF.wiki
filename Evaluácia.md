@@ -16,3 +16,5 @@ Dopyty prostredníctvom, ktorých sme naše riešenie evaluovali:
 10. title:pendray
 
 Výsledky vyhodnotenia:
+
+![Vyhodnotenie](https://github.com/ivanvykopal/VINF/blob/master/Vyhodnotenie.png)
